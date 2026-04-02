@@ -1,0 +1,13 @@
+{
+  "name": "qrspi",
+  "owner": {
+    "name": "Tom Fuertes"
+  },
+  "plugins": [
+    {
+      "name": "qrspi",
+      "source": "./",
+      "description": "Structured feature development: Query, Research, Spec, Plan, Implement."
+    }
+  ]
+}
