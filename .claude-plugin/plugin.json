@@ -1,0 +1,8 @@
+{
+  "name": "qrspi",
+  "description": "QRSPI workflow: Query, Research, Spec, Plan, Implement. Structured feature development with reviewable artifacts at each step.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tom Fuertes"
+  }
+}
